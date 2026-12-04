@@ -1,0 +1,28 @@
+{
+    "name": "augustash/wordpress-cron",
+    "description": "Runs WP-Cron from an outside scheduler: a key-guarded URL that returns at once and starts wp-cli's due events as a detached process.",
+    "type": "wordpress-plugin",
+    "license": "GPL-2.0-or-later",
+    "homepage": "https://github.com/augustash/wordpress-cron",
+    "authors": [
+        {
+            "name": "August Ash",
+            "homepage": "https://augustash.com"
+        }
+    ],
+    "require": {
+        "php": ">=7.4",
+        "composer/installers": "^1.0 || ^2.0"
+    },
+    "extra": {
+        "installer-name": "wordpress-cron",
+        "branch-alias": {
+            "dev-master": "1.x-dev"
+        }
+    },
+    "config": {
+        "allow-plugins": {
+            "composer/installers": true
+        }
+    }
+}
